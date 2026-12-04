@@ -10,6 +10,10 @@
     {
       "matchDepTypes": ["engines"],
       "rangeStrategy": "replace"
+    },
+    {
+      "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
+      "automerge": true
     }
   ]
 }
