@@ -29,7 +29,7 @@
     "honox": "^0.1.63"
   },
   "devDependencies": {
-    "@hono/vite-build": "^1.11.1",
+    "@hono/vite-build": "^1.12.0",
     "@hono/vite-dev-server": "^0.26.1",
     "@tailwindcss/vite": "^4.3.3",
     "@tsconfig/strictest": "^2.0.9",
